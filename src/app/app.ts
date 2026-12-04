@@ -6,9 +6,8 @@ import { Header } from './component/header/header'; // (1) Ajout de l'import de 
   selector: 'app-root',
   imports: [RouterOutlet, Header], // (2) Ajouter la classe Header à la liste desimports.
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
-
 export class App {
   protected readonly title = signal('table-mult-app');
 }
